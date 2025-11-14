@@ -74,3 +74,6 @@ async def start_server():
 def main():
     """Synchronous entry point that runs the main async function."""
     asyncio.run(start_server())
+
+if __name__ == "__main__":
+    main()
